@@ -3,10 +3,11 @@
 攻城戦・市街戦・洞窟など、近くから見た戦闘マップを作る、ブラウザで動くエディタです。
 色分けの表に地面や城壁を塗り、門・塔・家・階段などを置くと、ドット絵風のマップが自動でつながって描かれます。SRPG Studio のマップファイル（.smap）として書き出せます。
 
-A browser-based editor for close-up battle maps (sieges, towns, ruins, slums, caves), with export to SRPG Studio map files (.smap). Japanese UI. Everything runs locally in a single `index.html`; no server, no external libraries.
+A browser-based editor for close-up battle maps (sieges, towns, training grounds, ruins, slums, caves), with export to SRPG Studio map files (.smap). Japanese UI. Everything runs locally in a single `index.html`; no server, no external libraries.
 
 ![攻城戦の見本](images/siege.png)
 ![洞窟の見本](images/cave.png)
+![訓練場の見本](images/training.png)
 
 ## 使い方
 
@@ -29,6 +30,7 @@ A browser-based editor for close-up battle maps (sieges, towns, ruins, slums, ca
 | 街 | 家、教会、屋台、井戸、噴水。範囲に家並みを作れます |
 | 城内 | 床、じゅうたん、内壁、玉座、柱、扉、宝箱 |
 | 戦場 | はしご、投石機、天幕、柵など |
+| 訓練場 | 訓練人形、的、剣・槍・斧・弓の武器立て、鎧立て、盾立て、軍旗、横木の柵、鍛冶の炉など。範囲を囲むと、訓練場をまとめて作れます |
 | 廃墟・貧民窟 | 城や街を崩れた姿に置き換える。あばら家と小物を詰めて並べる |
 | 洞窟 | 鍾乳洞・地底湖・流れる川を、毎回ちがう形に掘る。暗くして、明かりのまわりだけを照らせます |
 
